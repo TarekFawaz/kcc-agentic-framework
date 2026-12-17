@@ -527,3 +527,4 @@ Start with [CONTRIBUTING.md](./CONTRIBUTING.md) and
 ## License
 
 KCC framework (c) 2026 Tarek Fawaz, [tikasway.dev](https://tikasway.dev/kcc). Licensed under the terms in [LICENSE](./LICENSE).
+The same license applies to the KCC CLI and its binary distributions. See the [CLI v0.6.0 license clarification](./LICENSE-CLI-v0.6.0.txt).
