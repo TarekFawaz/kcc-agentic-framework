@@ -6,6 +6,9 @@ Copyright © 2026 Tarek Fawaz · tikasway.dev. Licensed under the terms in this 
 This license governs the KCC framework starting from version 1.0.0 and
 applies to all subsequent versions unless a future version explicitly
 supersedes it. The current published version is 1.2.0.
+The framework and CLI use independent version numbers.
+This License also applies to the KCC CLI, including v0.6.0,
+its standalone executables and packaged distributions.
 
 ----------------------------------------------------------------------
 SCOPE OF INTELLECTUAL PROPERTY
