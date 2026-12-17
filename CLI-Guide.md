@@ -424,3 +424,5 @@ their `.KCC/tools/` folder.
 ---
 
 KCC framework (c) 2026 Tarek Fawaz, [tikasway.dev](https://tikasway.dev/kcc). Licensed under the terms in [LICENSE](./LICENSE).
+The KCC CLI uses independent versioning and is governed by the same KCC License.
+For v0.6.0, see [CLI license coverage](./LICENSE-CLI-v0.6.0.txt).
